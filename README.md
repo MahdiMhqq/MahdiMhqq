@@ -74,18 +74,18 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 02 June 2023 - To: 09 December 2026
+From: 02 June 2023 - To: 10 December 2026
 
-Total Time: 2,300 hrs 57 mins
+Total Time: 2,304 hrs 24 mins
 
-TypeScript                 1,737 hrs 52 mins     >>>>>>>>>>>>>>>>>>>------   75.53 %
-Markdown                   127 hrs 28 mins       >------------------------   05.54 %
-JSON                       107 hrs 58 mins       >------------------------   04.69 %
-JavaScript                 100 hrs 26 mins       >------------------------   04.37 %
-YAML                       49 hrs 4 mins         >------------------------   02.13 %
-Other                      41 hrs 14 mins        -------------------------   01.79 %
+TypeScript                 1,738 hrs 3 mins      >>>>>>>>>>>>>>>>>>>------   75.42 %
+Markdown                   129 hrs 51 mins       >------------------------   05.64 %
+JSON                       108 hrs 9 mins        >------------------------   04.69 %
+JavaScript                 100 hrs 30 mins       >------------------------   04.36 %
+YAML                       49 hrs 7 mins         >------------------------   02.13 %
+Other                      41 hrs 16 mins        -------------------------   01.79 %
 SCSS                       20 hrs 15 mins        -------------------------   00.88 %
-Bash                       16 hrs 59 mins        -------------------------   00.74 %
+Bash                       17 hrs 4 mins         -------------------------   00.74 %
 HTML                       14 hrs 12 mins        -------------------------   00.62 %
 Docker                     13 hrs 36 mins        -------------------------   00.59 %
 ```
